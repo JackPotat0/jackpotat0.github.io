@@ -154,12 +154,12 @@ Story/Plot: With all the groundwork set up in DR1, they get to expand on the the
  <details>
   <summary>2-3</summary>
   Too many things go unexplained even after the reveal (ultimate despairs have physical buff i guess). Its significance only ties to the endgame and does not really make a lot of sense at first. But it is a great hint to the endgame reveal that leads to an aha moment. People say Hiyoko's arc got cut short there and is bad, but I think that is precisely the irony.  
-  [2nd playthough] She really did just teleport to music venue without Hajime noticing, then run back inside the hospital. Other than this bug, the story execution for this trial is actually really good, tying in the themes of belief and doubt naturally. I am not sure if Hiyoko even deserve an arc now, based on her attitude after case 2.
+  [2nd playthrough] She really did just teleport to music venue without Hajime noticing, then run back inside the hospital. Other than this bug, the story execution for this trial is actually really good, tying in the themes of belief and doubt naturally. I am not sure if Hiyoko even deserve an arc now, based on her attitude after case 2.
 </details>
  <details>
   <summary>2-4</summary>
   Gundham... I don't even have a reason to start caring about him. I guess his character is just executed poorly. But the case itself is great and it is almost a perfect crime if not for one uncontrollable factor.  
-  [2nd playthough] This case acts as a prologue to case 5 narratively, with how Nagito emphasizes on this case being the opening act. He even goes as far as trying to hijack Closing Argument to end this faster. This case just becomes even better with this fact.
+  [2nd playthrough] This case acts as a prologue to case 5 narratively, with how Nagito emphasizes on this case being the opening act. He even goes as far as trying to hijack Closing Argument to end this faster. This case just becomes even better with this fact.
 </details>
  <details>
   <summary>2-5</summary>
@@ -328,7 +328,7 @@ Story: To chase the childish dream or to live in the present, which one is the w
 
 Characters: The casts are all deeply flawed and humane characters. The MC (somehow Li Mo becomes Jun Lee in the translation) is a very classic Exiled Prince, with a pleasant character development. Remi's bratty attitude is very justified and well handled. Eda is just great all around, not a Mary Sue, and still a strong willed person. All three main casts relates to one another, but expressed as very different arcs and ends on different resolutions, creating this cohesion with interesting interactions. I do think the game is intentionally toning down the romance subtexts, to give more focus on the character themselves. I played on Mandarin sub and dub, as the game is originally produced in. The dialogues flows naturally without being too soap opera-ish or cringy (is this a Chinese game problem? This game is written by Taiwanese). The VAs' delivery are on point. 
  
-Gameplay: It is on the easier side. The musical element did not play a huge role (or more accurately, there are puzzles with music elements but not musical puzzles). Puzzle solving is very elementary. The DnD style space exploration with resource management is the more fun part, often giving some room for role playing. I just wished that we can complete the achievements without doing multiple playthoughs because I kind of want to keep the magic of my first run.
+Gameplay: It is on the easier side. The musical element did not play a huge role (or more accurately, there are puzzles with music elements but not musical puzzles). Puzzle solving is very elementary. The DnD style space exploration with resource management is the more fun part, often giving some room for role playing. I just wished that we can complete the achievements without doing multiple playthroughs because I kind of want to keep the magic of my first run.
  
 Music: It is a standard cinematic storytelling soundtrack, with emotional bursts and ambience, helps a lot in immersion. The ending themes might sound generic without context; but in that scene, it hits like a truck and in some ways, helps to express and relieve the complex emotions felt throughout the scene. Absolutely brilliant. 
  
@@ -470,7 +470,7 @@ Characters: I did not expect them to take away Randy and Tio at first, how I mis
 
 Cameos are great as usual, Ries actually looks better in Crossbell artstyle. And they didn't forget about Kevin! and they won't, right... Dieter is quite fine as a character, motivations and actions and all, just the back story about magic is a bit eh. Mariabell's character fully revolves around that, so it's quite lame, lamer than that is her witch outfit which looks like a bad cosplay. I can agree that Grimwood as a villain feels like a twist for the sake of it but you have to admit that it is funny how he change his mind from just one anime speech.
 
-Gameplay: Same old as Zero. Nothing too innovative. Master Quartz takes a bit too long to level for customization in first playthough. For some reason I am still running low on sepith even near late game, until there are no more quartz upgrades, I still think I don't have enough to fully build every playable member (this was written at the start of Azure Tree by the way, I knew nothing...). I like how the game subtly guides you to build Lloyd by taking away Randy. That final "dungeon" is actually as long as Berseria's, luckily it is about twice as bearable.
+Gameplay: Same old as Zero. Nothing too innovative. Master Quartz takes a bit too long to level for customization in first playthrough. For some reason I am still running low on sepith even near late game, until there are no more quartz upgrades, I still think I don't have enough to fully build every playable member (this was written at the start of Azure Tree by the way, I knew nothing...). I like how the game subtly guides you to build Lloyd by taking away Randy. That final "dungeon" is actually as long as Berseria's, luckily it is about twice as bearable.
 
 Music: Somehow Zero's vibe is better, maybe because there are so many ambience and generic sounding tracks like Orchis Tower. There are some stand out tracks like Knox forest theme but replacing Afternoon in Crossbell for an objectively inferior one is not it. Special Support Section is only used once iirc. In exchange we get some of the greatest battle and boss themes in the entire series. At this point I will say this game has the best collection of battle themes across all Falcom games, and I know that is a very strong claim.
 
@@ -746,7 +746,7 @@ Yeah it's a genre defining classic, with endless supplies of hope and despair. G
 <details>
   <summary>1-1</summary>
   Pretty decent introductory case, simple and effective character arc for Sayaka and a nice warmup to the game's mechanics with a really easy murder. <br><br>
-  [2nd playthough] This case is really well executed. Other than too easy solve I cannot find anything else to complain.
+  [2nd playthrough] This case is really well executed. Other than too easy solve I cannot find anything else to complain.
 </details>
 <details>
   <summary>1-2</summary>
@@ -756,7 +756,7 @@ Yeah it's a genre defining classic, with endless supplies of hope and despair. G
   <summary>1-3</summary>
   Celeste is immediately sus. But if it is enough to fool most of others it works (but why even attempt this when you know there are geniuses like Kyoko and Byakuya around??). As observers it is easy to know she is weird but not for Makoto & co. It would be worse if Makoto somehow get an IQ boost here. Even if I know Celeste is the culprit without needing much hint, I still want to follow Makoto's steps to reach the conclusion. I would agree this whole thing can be executed a lot better. But I can get over with this and get the writer's intention.
   <br><br>
-  [2nd playthough] Watching Celeste's plan fall apart in the trial just makes me wonder why does she even try? 
+  [2nd playthrough] Watching Celeste's plan fall apart in the trial just makes me wonder why does she even try? 
 </details>
 <details>
   <summary>1-4</summary>
@@ -766,13 +766,13 @@ Yeah it's a genre defining classic, with endless supplies of hope and despair. G
   <summary>1-5</summary>
   I cannot care about this Mukuro I barely know about. This case's entire purpose is the execution part and leading into Ch 6. Kyoko's backstory honestly is not all that impressing.
   <br><br>
-  [2nd playthough] I should commend that the writer keep the feelings grounded and did not overdramatize this.
+  [2nd playthrough] I should commend that the writer keep the feelings grounded and did not overdramatize this.
 </details>
 <details>
   <summary>1-6</summary>
   It is time for Makoto to become the anime protagonist. Good ending.
   <br><br>
-  [2nd playthough] This is most probably my favourite surviving cast as a whole.
+  [2nd playthrough] This is most probably my favourite surviving cast as a whole.
 </details>
 
 <br>
@@ -847,7 +847,7 @@ Third semester is better than I remembered. It being tacked on like an afterthou
 
 Characters: The party dynamic is fine I guess, the big shortcoming is that everyone are only mutual friends with MC but no deep relationship with each other. It is not as unique as P3 or has fantastic chemistry like P4, but I can see this being some people's favourite party. Also these guys definitely chat on the phone too much. The confidants aka SL has two very distinctive purposes, for non party members is all kinds of oppressed people in all walks of life. The side characters arc often involves a villain which has the same issue as above section. For the party members, mostly is their extension of their arc or get involved in their circle, their growth in them feels somewhat trivial to me. Maruki's confidant is definitely one of the more interesting ones. Remade Akechi link is also pretty fine, but still not quite enough to be a compelling rival. Kasumi is handled a lot better than Marie, but there ae still a lot of traces of shoehorning.
 
-Gameplay: This game is one of, if not the most stylish game of the 2010s. Combat flows smoothly, I love how mastering inputs alone improves combat experience. Every other RPG menu feels so clunky after coming out of this one. Movement is fluid, dungeons are generally well thought and nicely designed. The only downside is that this game gives you way too many OP tools to trivialize the game (All ma- elemental skills in 2nd dungeon and Auto-Masuku before 3rd dungeon??? what is even happening) and with previous SMT game knowledge it becomes a slaughter on Normal difficulty (not using DLC too). I am too chicken to use Hard on my first playthough.
+Gameplay: This game is one of, if not the most stylish game of the 2010s. Combat flows smoothly, I love how mastering inputs alone improves combat experience. Every other RPG menu feels so clunky after coming out of this one. Movement is fluid, dungeons are generally well thought and nicely designed. The only downside is that this game gives you way too many OP tools to trivialize the game (All ma- elemental skills in 2nd dungeon and Auto-Masuku before 3rd dungeon??? what is even happening) and with previous SMT game knowledge it becomes a slaughter on Normal difficulty (not using DLC too). I am too chicken to use Hard on my first playthrough.
 
 Music: This is one of my gateways to video game music so definitely have special feelings for this OST. Beneath the Mask is possibly one of Meguro's greatest track. Way too many bangers to count. Take Over is officially the best battle theme in the Persona main games.
 
@@ -1041,10 +1041,18 @@ Music: The OST is painfully mid, even worse than CS2 which has some masterpieces
 
 | Story/Plot    | Characters    | Gameplay  | Music        | Best Girls/Boys |
 | ------------- | ------------- | --------- | ------------ | --------------- |
-| A+ | S- | S | A | Musse |
+| A | A+ | S | A | Musse |
 
 Best tracks: Seductive Shudder, Bonds -Relations-, Burning Throb
 
+#### Mass Effect 1
+Cool sci-fi story. Fantastic worldbuilding and lore. The party really didnt bond as I expected, they still dont feel like a team at all, only following Shepard on their own, maybe I am too used to JRPG style dynamics. I didnt really bother with the gunplay. Wish there's more dialogue options for each party member. Things only got real by endgame, could have been sooner.
+
+Choices: Sacrifice Kaidan, Sacrifice Council, Pick Captain Anderson as leader
+
+| Story/Plot    | Characters    | Gameplay  | Music        | Best Girls/Boys |
+| ------------- | ------------- | --------- | ------------ | --------------- |
+| A | A+ | A | B | Wrex/Tali |
 
 
 ---
@@ -1353,6 +1361,58 @@ Music: It's not bad but nothing too impressive.
 | ------------- | ------------- | --------- | ------------ | --------------- |
 | B | A- | A | B | Feena |
 
+#### White Album: Memories Falling Like Snow (PC)
+This is not a story for everyone, that is the only reason why it is here. I am obsessed with the anime, the game is quite good too. I got Yuki's ending on Christmas so yay.
+
+I know the original doesnt let you see who you will meet, but since players will optimize the fun, putting it there only reduce the unneccessary SL. The grind for platinum is more brutal than it looks.
+
+<details>
+  <summary>Touya/Yuki</summary>
+    Touya is a plastic boyfriend, plastic friend even. He definitely earned that title. He and Yuki are bounded by loneliness, seems unable to escape from each other and simply codepending. Is this really a healthy relationship? He still thinks Yuki will somehow leave him one day. He knows that he can only provide surface level support for Yuki, yet he does nothing to try to get to her core desires, and ultimately lost to Eiji (offscreen btw). 
+      <br><br>
+	I am so glad there is no bad ending and rushing Yuki can get her ending just fine. Some of the wording in that ending screams like I actually two-timed and got the bad ending. She is so so much cuter than the anime version, and her anime version is very likeable already. 
+	  <br><br>
+	Her arc is much more polished in the anime, it feels like sleeping together solves most of the problem in the game. How does she deal with Eiji, who actually has won her heart, is it by using the sense of superiority over Touya? Touya claims there is no more loneliness but is that really true? She still is not and could not be present in his daily life, and he is not trying to match her in her growth. Maybe this is the brilliance of this game, it sharply points out all the different forms of loneliness and gives freedom to them, and the cruelest thing is that the only way MC could not escape is to stay with Yuki. In comparison, the anime is much kinder in giving Touya a brand new outlook to work things out with Yuki again.
+</details>
+<details>
+  <summary>Rina</summary>
+  Actual goddess. Absolute perfection of a character. Love that handshake joke. Rina's characterization is actually slightly stronger here than the anime with the plotline of jealousy towards Yuki for his brother's affection. 
+</details>
+<details>
+  <summary>Mana</summary>
+  Tsundere cute, no elaboration needed. She has some banger roast too.
+</details>
+<details>
+  <summary>Akira</summary>
+  Completely different from the anime. I can see why it needs to be changed for the anime to work. This version of him is just a nice dude, and he's got a good dynamic with Touya too.
+</details>
+<details>
+  <summary>Misaki</summary>
+
+</details>
+<details>
+  <summary>Haruka</summary>
+	She is mostly the same as the anime version.
+</details>
+<details>
+  <summary>Yayoi</summary>
+  I did not talk to her once in my first playthrough out of spite. Her daily dialogues are kinda meh as well.
+</details>
+<details>
+  <summary>Sayoko</summary>
+
+</details>
+<details>
+  <summary>Eiji</summary>
+  He is actually funny in this one. That little exchange with Yayoi post Christmas Eve concert is comedy gold.
+</details>
+
+| Story/Plot    | Characters    | Gameplay  | Music        | Best Girls/Boys |
+| ------------- | ------------- | --------- | ------------ | --------------- |
+| S- | S | B | S+ | Yuki/Rina/Mana |
+
+Best tracks: White Album, Like Old Times, Powder Snow
+
 ---
 
 ### **PRETTY nice but skippable**
@@ -1556,7 +1616,7 @@ On hold, just didn't grab me...?
 combat is too barebones, lack of real control, also Sakuraba I just don't like you that much
 
 #### Legend of Mana (PS1) 
-Combat is too clunky, non linear layout is too uncomfortable for me. This is Yoko Shimomura's single best standalone OST. It captured the magical fantasy world like no other, not even her future works has this degree of raw imagination. I will die on this hill.
+Combat is too clunky, non linear layout is too uncomfortable for me. This is Yoko Shimomura's single best standalone OST. It captured the magical fantasy world like no other, not even her future works has this degree of raw imagination. I will die on this hill. Considering a 2nd guided playthrough.
 
 #### Vagrant Story (PS1)
 Not my kind of thing. The story sure is intriguing, will be sure to check out.
@@ -1579,7 +1639,7 @@ I feel like I have seen enough and there is nothing to keep me going on.
 I tried.
 
 #### Valkyrie Profile (Progress before dropped: 50%)
-Again, non linear storytelling rarely works for me.
+Again, non linear storytelling rarely works for me. Considering a 2nd guided playthrough.
 
 #### Shadow Hearts (Progress before dropped: 95%)
 Emulator decides to erase heal/shop point right before final boss, not that I really care about the ending at that point. I watched it, it was ok.
@@ -1656,7 +1716,7 @@ Based on overall enjoyment. Order may be different based on different aspects.
 `2FM >> 1 >> Days >> BBS = Re:COM `
 
 #### **Persona**
-`4 > 3 > 5 Royal >> 2:IS > Q`
+`4 > 3 Portable > 5 Royal > 3 FES >> 2:IS > Q`
 
 #### **Ys**
 `Lacrimosa of Dana >> Origin > Oath in Felghana >= Memories of Celceta > SEVEN > Ark of Napishtim > Ys I+II`
